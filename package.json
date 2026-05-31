@@ -1,0 +1,16 @@
+{
+  "name": "aethera-system-bot",
+  "version": "6.0.0",
+  "description": "Aethera System V6 - Auto Setup Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.4.1"
+  },
+  "author": "Aethera System",
+  "license": "MIT"
+}

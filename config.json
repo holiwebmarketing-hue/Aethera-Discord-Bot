@@ -1,0 +1,90 @@
+{
+  "roles": [
+    {
+      "name": "👑 Aethera Core",
+      "color": "#FFD700",
+      "permissions": ["Administrator"],
+      "position": 7,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "🔷 System Admin",
+      "color": "#00F5FF",
+      "permissions": ["Administrator"],
+      "position": 6,
+      "hoist": true,
+      "mentionable": true
+    },
+    {
+      "name": "✨ Elite Member",
+      "color": "#7B2CBF",
+      "permissions": [],
+      "position": 5,
+      "hoist": true,
+      "mentionable": false
+    },
+    {
+      "name": "⚡ Active Node",
+      "color": "#00F5FF",
+      "permissions": [],
+      "position": 4,
+      "hoist": false,
+      "mentionable": false
+    },
+    {
+      "name": "🌐 Member",
+      "color": "#4A5568",
+      "permissions": [],
+      "position": 3,
+      "hoist": false,
+      "mentionable": false
+    }
+  ],
+  "categories": [
+    {
+      "name": "🔷 │welcome│",
+      "channels": [
+        { "name": "✦・تعليمات", "type": 0 },
+        { "name": "✦・أدوار-تفاعلية", "type": 0 },
+        { "name": "✦・إعلانات-النظام", "type": 0 }
+      ]
+    },
+    {
+      "name": "💎 │core-hub│",
+      "channels": [
+        { "name": "✦・الغرفة-الرئيسية", "type": 0 },
+        { "name": "✦・بث-مباشر-3D", "type": 2 },
+        { "name": "✦・عدادات-الحصة-المباشرة 📊", "type": 0 },
+        { "name": "✦・تحديثات-الزمن-4D ⏱️", "type": 0 }
+      ]
+    },
+    {
+      "name": "🎮 │community│",
+      "channels": [
+        { "name": "✦・دردشة-عامة", "type": 0 },
+        { "name": "✦・معرض-الإبداعات", "type": 0 },
+        { "name": "✦・ألعاب-وتحديات", "type": 0 },
+        { "name": "✦・صوتيات-غامرة 🔊", "type": 2 }
+      ]
+    },
+    {
+      "name": "🔐 │elite-zone│",
+      "restricted": "VIP",
+      "channels": [
+        { "name": "✦・غرفة-الذهب", "type": 0 },
+        { "name": "✦・استثمار-مبكر", "type": 0 },
+        { "name": "✦・اجتماعات-خاصة", "type": 2 }
+      ]
+    },
+    {
+      "name": "🛡️ │admin│",
+      "restricted": "STAFF",
+      "channels": [
+        { "name": "✦・سجل-التدقيق", "type": 0 },
+        { "name": "✦・إدارة-الأدوار", "type": 0 },
+        { "name": "✦・تحكم-بالكاميرا-الافتراضية", "type": 0 }
+      ]
+    }
+  ]
+}
